@@ -1,0 +1,51 @@
+csv_path: C:\Users\NXTWAVE\Downloads\Walmart sale Prediction\archive\Walmart.csv
+out_dir: C:\Users\NXTWAVE\Downloads\Walmart sale Prediction
+date_col_candidates:
+- Date
+- date
+- Week
+- week
+- ds
+target_col_candidates:
+- Weekly_Sales
+- weekly_sales
+- Sales
+- sales
+- y
+- target
+store_col_candidates:
+- Store
+- store
+- store_id
+dept_item_candidates:
+- Dept
+- Department
+- dept
+- Item
+- item
+- Category
+- category
+isholiday_candidates:
+- IsHoliday
+- is_holiday
+- Holiday
+- holiday
+valid_weeks: 12
+lags:
+- 1
+- 2
+- 3
+- 4
+- 8
+- 12
+rolls:
+- 2
+- 4
+- 8
+random_state: 42
+use_lightgbm: true
+keras_hidden:
+- 128
+- 64
+keras_epochs: 20
+keras_batch_size: 256
